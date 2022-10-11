@@ -11,6 +11,7 @@ To answer this research question we will look into the dataset found [1]. This d
 - A world map visualizing the emissions per country with a drop-down menu to select dates and specific countries.
 - Bar graphs visualizing emissions per country on a fixed time period.
 - Sectorial effects per country group
+- Analysis of peaks and comparing this to measures taken by governments
 
 The major transport sectors that can be found are aviation, ground transport and shipping.
 
