@@ -1,7 +1,7 @@
-This is a project made by:
-Wouter Sougé
-Max Hendriks
-Tim Traas
+This is a project made by: \n
+Wouter Sougé \n
+Max Hendriks \n
+Tim Traas    \n
 
 
 We will research the following question: 
