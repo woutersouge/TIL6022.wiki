@@ -17,4 +17,5 @@ The major transport sectors that can be found are aviation, ground transport and
 
 
 References: <br>
-[1]: Liu, Z., Ciais, P., Deng, Z. et al. Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic. Nat Commun 11, 5172 (2020). https://doi.org/10.1038/s41467-020-18922-7
+[1]: Liu, Z., Ciais, P., Deng, Z. et al. Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic. Nat Commun 11, 5172 (2020). https://doi.org/10.1038/s41467-020-18922-7 <br>
+[2]: https://datahub.io/core/geo-countries#resource-countries
